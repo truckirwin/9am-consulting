@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-white text-navy-900 antialiased;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center text-primary-600 hover:text-primary-700 font-semibold px-8 py-4 transition-all duration-300 text-base;
+    letter-spacing: 0.01em;
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center text-white hover:text-white/90 font-semibold px-8 py-4 transition-all duration-300 text-base;
+    letter-spacing: 0.01em;
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center text-navy-700 hover:text-primary-600 font-semibold px-8 py-4 transition-all duration-300 text-base;
+  }
+  
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-20 md:py-28 lg:py-36;
+  }
+  
+  .card {
+    @apply bg-white rounded-2xl shadow-md hover:shadow-2xl transition-all duration-500 p-8 border border-navy-100/50;
+    backdrop-filter: blur(10px);
+  }
+  
+  .card-feature {
+    @apply bg-white/95 backdrop-blur-lg rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500 p-8 border border-navy-100/50;
+    transform: translateY(0);
+  }
+  
+  .card-feature:hover {
+    @apply -translate-y-2;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-600 via-primary-700 to-primary-800 bg-clip-text text-transparent;
+  }
+  
+  .gradient-overlay {
+    background: linear-gradient(135deg, rgba(25, 45, 105, 0.95) 0%, rgba(25, 45, 105, 0.85) 100%);
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .full-bleed {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+  }
+}
+

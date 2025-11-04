@@ -1,0 +1,21 @@
+# Replit configuration for Next.js
+# This file configures how Replit runs your Next.js application
+
+# Run command for development
+run = "npm run dev"
+
+# Language and entry point
+language = "nodejs"
+entrypoint = "package.json"
+
+# Port configuration
+# Next.js runs on port 3000 by default
+[[ports]]
+localPort = 3000
+externalPort = 80
+protocol = "http"
+
+# Environment variables (if needed)
+# [env]
+# NODE_ENV = "production"
+
